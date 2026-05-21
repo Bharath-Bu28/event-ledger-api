@@ -445,13 +445,15 @@ Tests include:
 
 ---
 
+# Implemented Bonus Features
+
+- Pagination support using limit and offset
+- Swagger/OpenAPI documentation through FastAPI
+- Concurrency handling note using eventId primary key constraint
+
 # Future Improvements
 
-Possible enhancements:
-
-- Pagination support
 - Docker containerization
 - Authentication and authorization
-- Concurrent duplicate event handling
 - Multi-currency support
 - Production database integration
